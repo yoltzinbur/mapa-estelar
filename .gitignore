@@ -1,0 +1,18 @@
+# Fronted
+frontend/node_modules/
+frontend/dist/
+
+# Backend
+backend/__pycache__/
+backend/.venv/
+*.pyc
+
+backend/data/*.bsp
+
+# Env
+.env
+.env.local
+
+# IA
+CLAUDE.md
+.claude/
